@@ -1,26 +1,40 @@
 # Computer Science Student @ Western University
 
 ## Skills
-**Languages:** Python, Java, C, C++, JavaScript, TypeScript, HTML, CSS, SCSS, SQL, Bash Scripting
+**Languages:** TypeScript, Sass (SCSS), HTML, JavaScript, Python, Java, C, C++, SQL
 
-**Frameworks, Libraries, and Tools:** React, Web Components, Docker, Kubernetes, AWS, MongoDB, Git, OpenAI, Flask, Watson AI (Speech-to-Text), Whisper,PyQt5, Llama3, Bootstrap, Figma
+**Frameworks, Libraries, and Tools:** React, Web Components, Jest, Playwright, Storybook, IBM Equal Access Accessibility 
+Checker, Figma Code Connect, Docker, Kubernetes, AWS, MongoDB, Git, OpenAI, Flask, Whisper, PyQt5, Watson AI
 
 ## Education
 **Western University**
-Honours Specialization in Computer Science (2026)
+Honours Specialization in Computer Science (2027)
 
 ## Work Experience
-**Front-End Developer Intern @ IBM | Carbon Design System (May 2025 - August 2026)**
+**Front-End Developer Co-op @ IBM Carbon Design System (May 2025 - Current)**
+
+TOOLS: React, Web Components, Sass (SCSS), Jest, Playwright, HTML, Figma Code Connect, NPM, Storybook
+
+- Built and maintained accessible, responsive components in IBM's open-source design system implementing in accordance with
+WCAG across both React and Web Components
+- Drove major workstreams within long-running initiatives, from API design through implementation, testing, documentation, 
+and release, working with designers and accessibility experts to reach consensus on public APIs
+- Co-led the Figma Code Connect initiative with one other developer, mapping hundreds of components and variants so designers 
+pull production-accurate code directly in Figma
+- Presented in Town Halls/Training Events to several hundred PMs, directors, engineers, designers, etc. on new enhancements, 
+recent initiatives, and contribution processes, fielding live Q&A and gathering adoption feedback that shaped follow-up work
+- Led PVR remediation on rotation (security triage, VEX affected/not-affected determination, package upgrades, fix validation) 
+and handled frontline support, bug triage, and PR review for internal teams and external open-source contributors
 
 **Web Developer @ Webstraw (Oct. 2023 - Apr. 2025)**
 
-TOOLS: REACT, HTML, CSS, DJANGO, FIGMA, GOOGLE ANALYTICS
+TOOLS: React, HTML, CSS, Django, Figma, Google Analytics
 - Led a team in the consistent enhancement of a university student resource website via agile methodology, driving a user-friendly interface and seamless access to critical information for 1200+ users
 - Directed the creation of 15+ new website pages and innovative projects through collaboration with cross-functional teams, meeting diverse student needs and thus increasing user base by 30%
 - Integrated Google Analytics to track user behaviour, yielding actionable insights that resulted in a 20% reduction in bounce rates and an 18% boost in time spent per page
 - Led bi-weekly scrum meetings and presented website analytics, translating data into strategic recommendations that resulted in a 20% increase in feature adoption and improved team alignment on objectives
 
-**Mathematics & Computer Science Tutor @ Tutor Doctor (Sept. 2023 - Current)**
+**Mathematics & Computer Science Tutor @ Tutor Doctor (Sept. 2023 - Apr. 2025)**
 - Delivered individualized tutoring sessions to 100+ students in mathematics and computer science, boosting students' grades by an average of 15% within the first two months
 - Used effective teaching strategies to improve comprehension and problem-solving skills, leading to significant academic gains
 
