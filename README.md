@@ -1,30 +1,27 @@
-# Computer Science Student @ Western University
+# Software Developer @ IBM
 
 ## Skills
-**Languages:** TypeScript, Sass (SCSS), HTML, JavaScript, Python, Java, C, C++, SQL
+**Languages:** TypeScript, JavaScript, Python, HTML, Sass (SCSS), CSS, Java, C, C++, SQL
 
-**Frameworks, Libraries, and Tools:** React, Web Components, Jest, Playwright, Storybook, IBM Equal Access Accessibility 
-Checker, Figma Code Connect, Docker, Kubernetes, AWS, MongoDB, Git, OpenAI, Flask, Whisper, PyQt5, Watson AI
+**Frameworks, Libraries, and Tools:** React, Web Components, Jest, Playwright, Storybook, IBM Equal Access Accessibility
+Checker, Figma Code Connect, Django, Flask, PyQt5, Git, NPM, Docker, Kubernetes, AWS, MongoDB, OpenAI, Gemini, Groq,
+Whisper, IBM Watson
 
 ## Education
 **Western University**
-Honours Specialization in Computer Science (2027)
+BSc Honours Specialization in Computer Science (2027)
 
 ## Work Experience
-**Front-End Developer Co-op @ IBM Carbon Design System (May 2025 - Current)**
+**Software Developer Co-op @ IBM (May 2025 - Current)**
 
 TOOLS: React, Web Components, Sass (SCSS), Jest, Playwright, HTML, Figma Code Connect, NPM, Storybook
 
-- Built and maintained accessible, responsive components in IBM's open-source design system implementing in accordance with
-WCAG across both React and Web Components
-- Drove major workstreams within long-running initiatives, from API design through implementation, testing, documentation, 
-and release, working with designers and accessibility experts to reach consensus on public APIs
-- Co-led the Figma Code Connect initiative with one other developer, mapping hundreds of components and variants so designers 
-pull production-accurate code directly in Figma
-- Presented in Town Halls/Training Events to several hundred PMs, directors, engineers, designers, etc. on new enhancements, 
-recent initiatives, and contribution processes, fielding live Q&A and gathering adoption feedback that shaped follow-up work
-- Led PVR remediation on rotation (security triage, VEX affected/not-affected determination, package upgrades, fix validation) 
-and handled frontline support, bug triage, and PR review for internal teams and external open-source contributors
+- Built and maintained accessible, responsive components for Carbon, IBM’s open-source design system, in React and Web Components, meeting WCAG 2.x AA
+- Owned features end-to-end, from API design through implementation, testing, documentation, and release, aligning designers and accessibility experts on public APIs
+- Co-led the Figma Code Connect integration, mapping 80+ components and 400+ variant options so designers pull production-accurate code directly in Figma
+- Presented at town halls and training events to 150+ PMs, directors, engineers, and designers on new enhancements, recent initiatives, and contribution processes, fielding live Q&A and gathering adoption feedback that shaped follow-up work
+- Served on the security response rotation: triaged vulnerabilities, assessed product exposure, upgraded affected dependencies, and validated fixes
+- Reviewed 600+ PRs from internal teams and external open-source contributors while handling frontline support and bug triage
 
 **Web Developer @ Webstraw (Oct. 2023 - Apr. 2025)**
 
@@ -32,27 +29,26 @@ TOOLS: React, HTML, CSS, Django, Figma, Google Analytics
 - Led a team in the consistent enhancement of a university student resource website via agile methodology, driving a user-friendly interface and seamless access to critical information for 1200+ users
 - Directed the creation of 15+ new website pages and innovative projects through collaboration with cross-functional teams, meeting diverse student needs and thus increasing user base by 30%
 - Integrated Google Analytics to track user behaviour, yielding actionable insights that resulted in a 20% reduction in bounce rates and an 18% boost in time spent per page
-- Led bi-weekly scrum meetings and presented website analytics, translating data into strategic recommendations that resulted in a 20% increase in feature adoption and improved team alignment on objectives
 
 **Mathematics & Computer Science Tutor @ Tutor Doctor (Sept. 2023 - Apr. 2025)**
 - Delivered individualized tutoring sessions to 100+ students in mathematics and computer science, boosting students' grades by an average of 15% within the first two months
 - Used effective teaching strategies to improve comprehension and problem-solving skills, leading to significant academic gains
 
 ## Projects
-**AI-Powered Multi-Modal Voice Assistant (Python, Groq Llama3, Google Generative AI, OpenAI, Faster Whisper)**
-- Engineered a cutting-edge AI voice assistant integrating real-time speech recognition and contextual image processing, enabling 50% faster response times and 30% more accurate speech recognition compared to standard assistants
-- Significantly expanded functionality and interaction capabilities by handling voice prompts and visual inputs in real-time via custom API integrations, thus, enhancing the system’s ability to dynamically process and respond to spoken commands, clipboard data, screenshots, and webcam captures
-- Developed a robust voice-activated scheduling system for managing alarms and reminders, supporting seamless real-time user notifications
+**Multi-Modal AI Voice Assistant (Python, Llama3 (Groq), Gemini, OpenAI, Faster Whisper)**
+- Engineered a multimodal AI voice assistant that answers spoken questions using screenshots, clipboard contents, and webcam captures as context
+- Designed an LLM routing pipeline where Llama 3 classifies each request and dispatches it to the right handler: Gemini for screenshot and webcam analysis, GPT for parsing reminder times, or clipboard and web search tools
+- Developed voice-controlled alarms and reminders that run as scheduled background tasks, with spoken notifications through streamed text-to-speech
 
 **Live Speech-to-Text Transcriber with Sentiment Analysis (Python, Watson AI, PyQt5, OpenAI)**
-- Built a real-time speech-to-text UI application using IBM Watson’s Speech-to-Text API, integrated with OpenAI’s GPT-3.5-turbo for sentiment analysis, facilitating live auto-captioning with 95% accuracy for enhanced accessibility and communication support
-- Implemented audio streaming and WebSocket communication to transcribe spoken input in real-time, utilizing PyAudio for audio capture and WebSocket for streaming data, reducing latency by 35%
-- Built advanced real-time sentiment analysis delivering immediate insights into conversational tone and emotional nuances, significantly enhancing users' understanding of emotional cues and social dynamics
+- Built a PyQt5 desktop app for live captioning with IBM Watson’s streaming Speech-to-Text API, combining interim and final transcripts for real-time display
+- Added live sentiment analysis with GPT that tracks the running transcript and updates as the conversation’s tone shifts
+- Offloaded WebSocket streaming to a background QThread, using Qt signals to push live captions to the UI while keeping it responsive
 
 **OCR PDF Translator (Python, HTML, CSS, JavaScript, Flask, OpenAI, PyPDF2, OCR.space, ReportLab)**
-- Designed and developed a full-stack web application that integrates advanced APIs for Optical Character Recognition (OCR) and AI-powered translation, providing users with an intuitive platform for processing and translating multi-language PDFs
-- Integrated OCR.space API for accurate text extraction, supporting 20+ languages, and OpenAI’s GPT models for 97% accurate and context-sensitive translations
-- Built with Flask, incorporating PyPDF2 and ReportLab for dynamic PDF manipulation and generation. Enhanced the front-end with HTML/CSS and JavaScript, ensuring a responsive and user friendly interface
+- Built a full-stack Flask web app that uses Optical Character Recognition (OCR) to extract text from scanned PDFs in 24 languages and translates it with a user-selected GPT model
+- Split large documents into 3-page OCR batches and 3,000-character translation chunks to stay within OCR.space and OpenAI API limits
+- Generated downloadable translated PDFs with ReportLab, using an embedded Unicode font with automatic line wrapping and pagination
 
 **Formula Fast (Java, JavaFX, Jira, Confluence)**
 - Developed an educational game to enhance arithmetic skills for elementary students, combining interactive gameplay with educational content for increased engagement.
